@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusShield</string>
+    <string name="accessibility_service_label">FocusShield Blocker</string>
+    <string name="accessibility_service_description">Blocks adult sites, Instagram Reels, YouTube Shorts, and prevents bypassing Strict Mode.</string>
+    <string name="device_admin_description">Prevents uninstalling FocusShield while Strict Mode is active.</string>
+</resources>
